@@ -49,7 +49,18 @@ Full change notes for each version are in [`cad/TVC_Mount/CHANGELOG.md`](cad/TVC
 
 *v1 design mistake: the servo bracket didn't leave enough clearance for the servo to slide in, so the bracket had to be broken to install it. v2 removed the bracket's outside strap so it flexes enough for the servo to slide in.*
 
-**Gimbal in motion:** [Servo sweep video](media/gimbal/TVC_ServoSweep.mp4) · [Final CAD assembly](media/gimbal/Working_TVC_Assembly.mp4)
+
+
+https://github.com/user-attachments/assets/d4da4094-3119-44c1-b242-1ed6478b48bd
+
+
+
+
+
+
+https://github.com/user-attachments/assets/9da89096-5205-4c9d-a882-9835fdcdd343
+
+
 
 ## Characterization
 
