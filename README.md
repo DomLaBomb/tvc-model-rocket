@@ -13,8 +13,11 @@ A self-stabilizing model rocket that steers by gimbaling its motor. I designed i
 | Recovery | Parachute deployed on schedule; recovered less than 1 yard from the launch pad |
 | Gimbal range | ±5° in pitch and yaw |
 
-<!-- TODO: after uploading, drag Launch_and_Recovery.mp4 into the GitHub README editor to embed it here -->
-**Flight video:** [Launch and recovery](media/flight/Launch_and_Recovery.mp4)
+
+
+https://github.com/user-attachments/assets/2a7c2edd-1e6f-41e1-87b0-844b05ee3fd3
+
+
 
 ## System Overview
 
