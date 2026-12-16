@@ -132,7 +132,18 @@ See [`firmware/README.md`](firmware/README.md) for details on each program.
 
 A pyrotechnic charge pushes a piston up the airframe, separating the nosecone and deploying the parachute. I tested the ejection system on the ground before flight.
 
-**Ejection tests:** [Ejection charge test](media/testing/Ejection_Charge_Test.mp4) · [Parachute ejection (slow motion)](media/testing/TC_Parachute_Ejection_Slow.mp4)
+
+
+https://github.com/user-attachments/assets/6aaf9094-a767-4716-8813-8cb583f3730b
+
+
+
+
+
+
+https://github.com/user-attachments/assets/fb3e2662-7a95-486b-a7d8-0487bc99621f
+
+
 
 ## Repository Structure
 
