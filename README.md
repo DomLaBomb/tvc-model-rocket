@@ -99,7 +99,7 @@ where $T$ is motor thrust, $L$ is the moment arm, $I$ is the moment of inertia, 
 
 $$\frac{L \sin\theta}{I} \approx 0.48\ \tfrac{\text{rad/s}^2}{\text{N}}\ \text{(wet)}, \qquad 0.59\ \tfrac{\text{rad/s}^2}{\text{N}}\ \text{(at burnout)}$$
 
-of angular acceleration. With the F15-4's 15 N average thrust, that's about $7.2\ \text{rad/s}^2$ (≈ 414 °/s²) at liftoff. Control authority increases through the burn, because as propellant is consumed the CG moves forward (longer moment arm) and the moment of inertia drops.
+of angular acceleration. With the F15-4's 14.7 N average thrust, that's about $7.2\ \text{rad/s}^2$ (≈ 414 °/s²) at liftoff. Control authority increases through the burn, because as propellant is consumed the CG moves forward (longer moment arm) and the moment of inertia drops.
 
 ## Electronics
 
