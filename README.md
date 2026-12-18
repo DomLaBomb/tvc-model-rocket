@@ -126,7 +126,7 @@ I built it in stages:
 3. **System tests:** powered-flight simulation and parachute ejection
 4. **Integration:** combined everything into the flight computer software across four versions (V4 flown)
 
-See [`firmware/README.md`](firmware/README.md) for details on each program.
+See [`firmware/firmware_README.md`](firmware/firmware_README.md) for details on each program.
 
 ## Recovery System
 
